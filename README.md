@@ -20,55 +20,56 @@ It fetches and displays the latest news from multiple sources using AWS-managed 
 - HTML, CSS, JavaScript  
 - Responsive design with multiple pages:
   - `index.html` (Home Page)
-  - `news.html` (Latest News)
-  - `about.html` (Project Overview)
+  - `news.html` (News Page)
+  - `about.html` (About Project)
 
 ---
 
-## 🧠 Architecture Diagram
+## 🏗️ Architecture Diagram
 *(See the `architecture/` folder for visual diagram)*  
-The flow is:
-> User → S3 Website → API Gateway → Lambda → DynamoDB → Response → Frontend Display
+**Flow:**  
+User → S3 Website → API Gateway → Lambda → DynamoDB → Response → Frontend Display
 
 ---
 
 ## 📸 Screenshots
+Add your images to the `screenshots/` folder and make sure filenames match. Example:
+
 | Feature | Preview |
 |----------|----------|
 | Home Page | ![Home Page](screenshots/home.png) |
 | News Page | ![News Page](screenshots/news.png) |
-| AWS Architecture | ![Architecture](architecture/diagram.png) |
+| AWS Architecture | ![Architecture](architecture/architecture-diagram.png) |
 
-*(Note: Actual screenshots are available in the `/screenshots` and `/screenrecordings` folders.)*
+> **Tip:** Use `.png` for screenshots (not `.jpg`) for better clarity. Make sure the folder and filename are exactly the same.
 
 ---
 
 ## 🎥 Demo Video
-Check the project demo video here → `screenrecordings/demo.mp4`
+https://youtu.be/3LIYVBY8ZL0
+
+
 
 ---
 
 ## 🚀 Deployment
-The project frontend is hosted on **Amazon S3**, using:
-- Static website hosting
-- Public access policy
-- Linked with AWS Lambda via **API Gateway**
+- Frontend hosted on **Amazon S3**  
+- Backend uses **AWS Lambda + API Gateway + DynamoDB**  
+- **EventBridge** triggers Lambda for periodic updates  
+- **CloudWatch** monitors logs and alerts
 
 ---
 
-## 🔍 Future Improvements
-- Add personalized news categories (based on user interest)
-- Enable authentication using Amazon Cognito
-- Deploy frontend using AWS CloudFront (CDN for faster access)
+## 🔭 Future Improvements
+- Add authentication using **AWS Cognito**  
+- Deploy frontend via **CloudFront CDN** for faster access  
+- Implement caching for faster news load
 
 ---
 
 ## 👨‍💻 Author
 **Tushar Kumar**  
 📧 [tusharkumarjuly14@gmail.com](mailto:tusharkumarjuly14@gmail.com)  
-🌐 [LinkedIn Profile](https://www.linkedin.com/in/tushaar-kumar-bb3ab128a/)  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/tushar1121s)  
 🗂️ GitHub: [tushar1121s](https://github.com/tushar1121s)
 
----
-
-⭐ *If you like this project, don't forget to star the repository!*
