@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NewsStream — Home</title>
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="NewsStream Home">
+        <div class="logo">NS</div>
+        <h1><span>News</span>Stream</h1>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="news.html">News Feed</a>
+        <a href="about.html">About</a>
+      </nav>
+      <button 
+        id="themeToggleBtn" 
+        aria-label="Toggle theme"
+        title="Toggle theme"
+        class="theme-toggle-btn"
+      >
+        <!-- icons -->
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></g></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display:none;"><path fill="currentColor" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-home" role="region" aria-label="Welcome section">
+      <div class="hero-logo">NS</div>
+      <h1 class="hero-title">Welcome to <span>NewsStream</span></h1>
+      <p class="hero-tagline">
+        Discover, personalize, and enjoy the latest headlines with a beautiful, modern experience.
+      </p>
+      <button class="btn hero-cta" id="goToNewsBtn">Go to News Feed</button>
+    </section>
+
+    <section class="features-home" aria-label="Key Features">
+      <article class="feature-item" tabindex="0" role="region" aria-labelledby="feature1-title">
+        <span class="feature-icon" aria-hidden="true">🗂️</span>
+        <h3 id="feature1-title">Category Filters</h3>
+        <p>Quickly browse news by your favorite topics and interests.</p>
+      </article>
+      <article class="feature-item" tabindex="0" role="region" aria-labelledby="feature2-title">
+        <span class="feature-icon" aria-hidden="true">🌗</span>
+        <h3 id="feature2-title">Light & Dark Modes</h3>
+        <p>Switch effortlessly between light and dark themes to suit any environment.</p>
+      </article>
+      <article class="feature-item" tabindex="0" role="region" aria-labelledby="feature3-title">
+        <span class="feature-icon" aria-hidden="true">⭐</span>
+        <h3 id="feature3-title">Bookmarks</h3>
+        <p>Save articles to read later whenever you want.</p>
+      </article>
+      <article class="feature-item" tabindex="0" role="region" aria-labelledby="feature4-title">
+        <span class="feature-icon" aria-hidden="true">⚡</span>
+        <h3 id="feature4-title">Real-Time Updates</h3>
+        <p>Receive the freshest headlines as news breaks.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="home.js"></script>
+</body>
+</html>
